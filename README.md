@@ -1,6 +1,6 @@
 # Git Pin
 
-[简体中文](README_zh.md)
+**English** | [简体中文](README_zh.md)
 
 Git Pin provides the `git pin` and `git unpin` external commands for adding or
 removing a Git repository from the native desktop application launcher. V1.2

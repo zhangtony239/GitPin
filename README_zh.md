@@ -1,6 +1,6 @@
 # Git Pin
 
-[English](README.md)
+[English](README.md) | **简体中文**
 
 Git Pin 提供 `git pin` 与 `git unpin` 两个 Git 外部命令，用于将 Git 仓库添加到操作系统的原生桌面应用启动器，或从中移除。V1.2 支持配置 IDE 命令行 executable，不再把启动器绑定到某个编辑器产品。
 
